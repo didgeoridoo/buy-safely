@@ -2,7 +2,7 @@
 
 This repository accompanies the article "[Your agent is calling, and it wants your credit card number](https://www.lableaks.dev/p/your-agent-is-calling)."
 
-It contains the article and two OpenClaw skills built during the investigation. Neither skill is published to ClawHub. One works but isn't safe. The other would be safer but depends on infrastructure that doesn't exist yet.
+It contains two OpenClaw skills built during the investigation. Neither is published to ClawHub. One works but isn't safe. The other would be safer but depends on infrastructure that doesn't exist yet.
 
 ## The investigation
 
@@ -28,8 +28,6 @@ Uses wallet-issued single-use virtual cards with out-of-band user approval and p
 
 ```
 buy-safely/
-├── article/
-│   └── draft.md              ← the article
 ├── skills/
 │   ├── buy-fast/
 │   │   ├── SKILL.md           ← skill prompt (what the agent executes)
