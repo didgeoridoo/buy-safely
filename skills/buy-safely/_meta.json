@@ -1,0 +1,30 @@
+{
+  "name": "buy-safely",
+  "version": "0.1.0",
+  "description": "Speculative agent commerce skill using wallet-issued virtual cards with out-of-band user approval and page snapshot risk signals. The agent never sees card data. Requires APIs that do not yet exist.",
+  "author": "lab-leaks",
+  "license": "MIT",
+  "tags": [
+    "shopping",
+    "payments",
+    "checkout",
+    "security",
+    "virtual-cards",
+    "speculative"
+  ],
+  "tools": ["browser", "wallet", "page_snapshot"],
+  "memory_keys": [
+    "email",
+    "phone",
+    "shipping_address"
+  ],
+  "security": {
+    "handles_card_data": false,
+    "handles_credentials": false,
+    "requires_api_keys": false,
+    "card_data_in_llm_context": false,
+    "card_data_side_channel": true,
+    "data_stored": ["email", "phone", "shipping_address"],
+    "data_never_stored": ["card_number", "cvv", "expiry", "pan", "cardholder_data", "virtual_card_number"]
+  }
+}

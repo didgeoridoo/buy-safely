@@ -1,0 +1,28 @@
+{
+  "name": "buy-fast",
+  "version": "1.0.0",
+  "description": "Proof-of-concept checkout skill using accelerated payment flows (Stripe Link, PayPal Fastlane, Shop Pay) via browser automation. Card data never enters the agent's context. Not published to ClawHub — see the accompanying article for why.",
+  "author": "lab-leaks",
+  "license": "MIT",
+  "tags": [
+    "shopping",
+    "payments",
+    "checkout",
+    "security",
+    "proof-of-concept"
+  ],
+  "tools": ["browser"],
+  "memory_keys": [
+    "email",
+    "phone",
+    "shipping_address",
+    "preferred_checkout_method"
+  ],
+  "security": {
+    "handles_card_data": false,
+    "handles_credentials": false,
+    "requires_api_keys": false,
+    "data_stored": ["email", "phone", "shipping_address", "preferred_checkout_method"],
+    "data_never_stored": ["card_number", "cvv", "expiry", "pan", "cardholder_data"]
+  }
+}
